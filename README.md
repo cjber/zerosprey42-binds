@@ -57,7 +57,7 @@ the class file's `source` records the folder name, so the provenance cannot drif
 
 ```sh
 C=~/.cache/wowmock/1.60.1.69913
-python3 tools/build-class.py ~/drive/proj/wow/tweaks-forever/Data/ClassSpells.lua \
+python3 tools/build-class.py ~/drive/mods/wow/tweaks-forever/Data/ClassSpells.lua \
   $C/SpellName.csv hunter assets/classes/hunter.json
 python3 tools/build-icons.py $C/SpellMisc.csv $C/ManifestInterfaceData.csv \
   assets/classes/hunter.json
