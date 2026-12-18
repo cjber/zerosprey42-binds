@@ -16,6 +16,6 @@
     "build": "bun tools/build-site.ts"
   },
   "devDependencies": {
-    "wrangler": "^4.174.0"
+    "wrangler": "^4.175.0"
   }
 }
